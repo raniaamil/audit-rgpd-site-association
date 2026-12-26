@@ -1,5 +1,7 @@
 # Audit RGPD d'un site d'association (cas réel, données anonymisées)
 
+Cas réel : site de l'association Maison d'Actions Solidaires, audité avec l'accord de sa présidente.
+
 Projet de portfolio GRC : audit de conformité RGPD d'un site web d'association réel (Next.js, Supabase, Vercel), mené de bout en bout : inventaire, registre, écarts, plan d'action, corrections en production, contrat de sous-traitance, gestion d'incidents.
 
 > **Transparence :** j'ai développé ce site moi-même, puis je l'ai audité comme si je ne l'avais pas écrit. Je n'ai donc pas d'indépendance vis-à-vis du périmètre ; la valeur du projet est dans la méthode, reproductible sur un autre site. Ce dépôt ne contient **aucune donnée réelle** : l'association, ses membres et ses utilisateurs ne sont pas nommés.
