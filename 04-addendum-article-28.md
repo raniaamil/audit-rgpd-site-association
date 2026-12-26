@@ -6,8 +6,8 @@
 
 ## Parties
 
-- **Le responsable de traitement** : l'association l'association, [adresse], représentée par [nom], présidente. Appelée « l'association ».
-- **La sous-traitante** : [nom], micro-entreprise de développement informatique, SIRET [numéro], [adresse]. Appelée « la développeuse ».
+- **Le responsable de traitement** : l'association Maison d'Actions Solidaires, 12 rue de la Corne de Bœuf, 94500 Champigny-sur-Marne, représentée par Marie Flore Alvine NGUEMCHE, présidente. Appelée « l'association ».
+- **La sous-traitante** : Rania AMIL, micro-entreprise de développement informatique, 26 rue de l'abbé glatz, 92600 Asnières-sur-seine. Appelée « la développeuse ».
 
 ## 1. Objet
 
@@ -64,7 +64,7 @@ Fait à [lieu], le [date], en deux exemplaires.
 
 | Pour l'association | Pour la développeuse |
 |---|---|
-| [nom, qualité] | [nom] |
+| Marie Flore Alvine NGUEMCHE, Présidente | Rania AMIL |
 | Signature | Signature |
 
 ---
