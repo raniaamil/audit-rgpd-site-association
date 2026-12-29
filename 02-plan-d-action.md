@@ -1,6 +1,6 @@
 # Plan d'action RGPD : site d'une association
 
-> **BROUILLON v3**, état au 26/12/2026 (corrections déployées en production).
+> **Version 3, validée par l'association.** État au 26/12/2026 (corrections déployées en production).
 > **Statuts** : *Fait* = en production ; *Préparé* = correction écrite sur une branche, non déployée ; *À faire* ; *Accepté* = écart connu, conservé en connaissance de cause (justification donnée).
 > **Gravité** : élevée = données exposées ou obligation légale non respectée ; moyenne = écart réel mais limité ; faible = amélioration.
 > Aucune donnée réelle dans ce document.
@@ -16,7 +16,7 @@
 | 5 | IP et user-agent collectés dans les messages de contact, jamais utilisés | Collecte inutile (minimisation) | Moyenne | Collecte supprimée, valeurs existantes effacées (SQL) | Fait |
 | 6 | Messages de contact conservés sans limite | Conservation excessive | Moyenne | Purge à 12 mois (pg_cron) | Fait |
 | 7 | Dossiers de fichiers (images, vidéos) listables par n'importe qui | Exposition de photos de personnes | Moyenne | Suppression de la politique de lecture trop large (SQL), puis nouveau contrôle du Security Advisor | Fait (nouveau contrôle du Security Advisor à refaire) |
-| 8 | Fonctions du site exécutées à Washington D.C. | Transfert de données hors UE | Moyenne | `vercel.json` avec la région Paris (cdg1) | Fait (région à confirmer dans les journaux) |
+| 8 | Fonctions du site exécutées à Washington D.C. | Transfert de données hors UE | Moyenne | `vercel.json` avec la région Paris (cdg1) | Fait (région Paris configurée ; vérification dans les journaux non réalisée) |
 | 9 | Journaux serveur contenant e-mails, noms et corps de requêtes | Données personnelles dans des journaux non maîtrisés | Moyenne | Journaux nettoyés (conservation des seuls journaux de sécurité) | Fait |
 | 10 | Fausse case « Je ne suis pas un robot » sans effet | Fausse impression de protection ; spam | Faible | Champ piège et limitation d'envois | Fait |
 

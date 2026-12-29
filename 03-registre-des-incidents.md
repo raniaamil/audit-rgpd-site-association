@@ -1,4 +1,4 @@
-# Registre des incidents de sécurité (art. 33-5 RGPD) : brouillon
+# Registre des incidents de sécurité (art. 33-5 RGPD)
 
 > Version anonymisée, publiable. Aucun nom, adresse e-mail ni identifiant réel.
 > Je ne suis pas juriste.
@@ -37,7 +37,7 @@ Route de création conçue pour le back-office sans contrôle de l'appelant, san
 - Exposition possible pendant 12 mois : **établie**.
 - Exploitation par un tiers : **non constatée** (aucun compte inconnu).
 - Atteinte aux droits et libertés probable : **non établie**.
-- Conclusion proposée : incident **sans violation de données constatée** ; notification à la CNIL non requise en l'état. Décision à confirmer par la présidente. Si un compte inconnu apparaissait par la suite, la notification (72 h) et l'information des personnes seraient à réévaluer immédiatement.
+- Conclusion proposée : incident **sans violation de données constatée** ; notification à la CNIL non requise en l'état. Décision confirmée par la présidente. Si un compte inconnu apparaissait par la suite, la notification (72 h) et l'information des personnes seraient à réévaluer immédiatement.
 
 ### 8. Suites
 - Informer la présidente (qui décide, en tant que responsable de traitement).
