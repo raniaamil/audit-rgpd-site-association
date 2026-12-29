@@ -1,6 +1,6 @@
 # Mentions d'information : site d'une association
 
-> **BROUILLON v1**, rédigé à partir du registre des traitements v3. À relire par la développeuse, puis à valider par l'association.
+> **Version 1, validée par l'association.** Rédigé à partir du registre des traitements v3.
 > Les crochets [ ] sont à compléter. Un ⚠ marque un point à confirmer avant publication. Rien ne doit être publié tant qu'il est faux ou incertain.
 
 ---

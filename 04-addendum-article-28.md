@@ -1,6 +1,6 @@
 # Addendum de sous-traitance (article 28 du RGPD) et clause sur le code source
 
-> **BROUILLON v1**, à relire par la développeuse puis à faire valider par la présidente de l'association. Je ne suis pas juriste : en cas de doute, faire relire par un juriste ou par la CNIL (modèles de clauses sur cnil.fr).
+> **Version 1, validée par l'association.** Je ne suis pas juriste : en cas de doute, faire relire par un juriste ou par la CNIL (modèles de clauses sur cnil.fr).
 > Un ⚠ marque un choix proposé à valider. Les noms et adresses entre crochets sont à remplir dans la version signée ; la version publiée sur GitHub reste anonymisée.
 > Cet addendum complète la facture et le cahier des charges existants.
 

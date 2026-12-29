@@ -1,6 +1,6 @@
 # Procédure de gestion des violations de données : site d'une association
 
-> **BROUILLON v1**, version anonymisée et publiable. À valider par l'association.
+> **Version 1, validée par l'association.** Version anonymisée et publiable.
 > Je ne suis pas juriste. Références : articles 33 et 34 du RGPD, guide de la CNIL sur les violations de données.
 
 ## 1. Qu'est-ce qu'une violation ?

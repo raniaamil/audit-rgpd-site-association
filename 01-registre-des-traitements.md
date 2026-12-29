@@ -1,6 +1,6 @@
 # Registre des traitements : site d'une association
 
-> **BROUILLON v5**, état au 18/11/2026 après déploiement des corrections en production, à valider par l'association. Sources : inventaire et vérification du code, schéma de la base, vérifications Supabase et Vercel.
+> **Version 5, validée par l'association.** État au 18/11/2026 après déploiement des corrections en production. Sources : inventaire et vérification du code, schéma de la base, vérifications Supabase et Vercel.
 > Un ⚠ marque tout ce qui est une proposition ou une hypothèse à valider. Sans ⚠, l'élément est issu du code ou de la base.
 > Les corrections de sécurité sont déployées en production depuis le 18/11/2026 ; les incidents passés sont consignés dans le registre des incidents (INC-01, INC-02). Aucune donnée réelle dans ce document.
 

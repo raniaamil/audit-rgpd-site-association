@@ -4,7 +4,7 @@ Cas réel : site de l'association Maison d'Actions Solidaires, audité avec l'ac
 
 Projet de portfolio GRC : audit de conformité RGPD d'un site web d'association réel (Next.js, Supabase, Vercel), mené de bout en bout : inventaire, registre, écarts, plan d'action, corrections en production, contrat de sous-traitance, gestion d'incidents.
 
-> **Transparence :** j'ai développé ce site moi-même, puis je l'ai audité comme si je ne l'avais pas écrit. Je n'ai donc pas d'indépendance vis-à-vis du périmètre ; la valeur du projet est dans la méthode, reproductible sur un autre site. Ce dépôt ne contient **aucune donnée réelle** : l'association, ses membres et ses utilisateurs ne sont pas nommés.
+> **Transparence :** j'ai développé ce site moi-même, puis je l'ai audité comme si je ne l'avais pas écrit. Je n'ai donc pas d'indépendance vis-à-vis du périmètre ; la valeur du projet est dans la méthode, reproductible sur un autre site. Ce dépôt ne contient **aucune donnée réelle** : le nom de l'association est cité avec l'accord de sa présidente, et les données personnelles (membres, utilisateurs) sont anonymisées.
 
 ## Ce que contient le dépôt
 
@@ -38,7 +38,7 @@ Projet de portfolio GRC : audit de conformité RGPD d'un site web d'association 
 - Pas d'indépendance (voir plus haut).
 - Pas de journaux d'accès sur la période d'exposition : on ne peut prouver ni l'exploitation ni son absence, seulement la vérification des comptes existants.
 - Les décisions de notification (CNIL, personnes) appartiennent à l'association ; ce dépôt documente l'évaluation, pas la décision.
-- Les bases légales et les délais sont des propositions à valider par l'association (marqués ⚠).
+- Les bases légales et les délais retenus ont été validés par l'association. Les marques ⚠ signalent les hypothèses.
 
 ## Suite du portfolio
 

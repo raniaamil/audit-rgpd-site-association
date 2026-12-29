@@ -1,7 +1,7 @@
 # Registre des incidents de sécurité (art. 33-5 RGPD) : brouillon
 
 > Version anonymisée, publiable. Aucun nom, adresse e-mail ni identifiant réel.
-> État : brouillon à relire et corriger. Je ne suis pas juriste : la qualification est à valider avec la fondatrice.
+> Je ne suis pas juriste.
 
 ## INC-01 : Création de comptes administrateur sans authentification
 
