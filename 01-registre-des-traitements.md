@@ -1,7 +1,7 @@
 # Registre des traitements : site d'une association
 
 > **Version 5, validée par l'association.** État au 18/11/2026 après déploiement des corrections en production. Sources : inventaire et vérification du code, schéma de la base, vérifications Supabase et Vercel.
-> Un ⚠ marque tout ce qui est une proposition ou une hypothèse à valider. Sans ⚠, l'élément est issu du code ou de la base.
+> Un ⚠ marque un choix retenu avec l'association (hypothèse initiale). Sans ⚠, l'élément est issu du code ou de la base.
 > Les corrections de sécurité sont déployées en production depuis le 18/11/2026 ; les incidents passés sont consignés dans le registre des incidents (INC-01, INC-02). Aucune donnée réelle dans ce document.
 
 ## 0. Responsable et sous-traitance
@@ -83,19 +83,19 @@
 
 ### Sous-traitants ultérieurs et transferts
 
-| Prestataire | Rôle | Localisation | À vérifier |
+| Prestataire | Rôle | Localisation | Point de contrôle |
 |---|---|---|---|
-| Vercel | Hébergement du site et exécution des API | Fonctions API : région cdg1 (Paris) configurée le 18/11/2026 (auparavant iad1, Washington D.C.) ; middleware et fichiers statiques sur le réseau mondial ; société américaine | Accord de traitement, garanties de transfert |
-| Supabase | Base de données et stockage de fichiers | Paris (eu-west-3) ; société américaine | Accord de traitement, accès par la société mère |
-| Google (Gmail, SMTP) | Envoi des e-mails | États-Unis ⚠ | Accord de traitement |
+| Vercel | Hébergement du site et exécution des API | Fonctions API : région cdg1 (Paris) configurée le 18/11/2026 (auparavant iad1, Washington D.C.) ; middleware et fichiers statiques sur le réseau mondial ; société américaine | Accord de traitement signé, garanties de transfert |
+| Supabase | Base de données et stockage de fichiers | Paris (eu-west-3) ; société américaine | Accord de traitement signé, accès par la société mère |
+| Google (Gmail, SMTP) | Envoi des e-mails | États-Unis ⚠ | Accord de traitement signé |
 | OVH | Nom de domaine et boîte mail (gérés par l'association) | UE ⚠ | Rattachement au registre de l'association |
 | PayPal, HelloAsso | Liens de don (bouton, QR code) | n/a | Responsables de traitement propres |
 
-## 8. À valider avec la fondatrice
+## 8. Points validés avec la fondatrice
 
-1. Les durées de conservation proposées.
-2. Les bases légales retenues.
+1. Les durées de conservation proposées ont été validées.
+2. Les bases légales retenues ont été validées.
 3. **Les comptes administrateur** : cinq comptes sur neuf ont tous les droits (dont la lecture des messages de contact). Qui a réellement besoin de ce rôle ? Les 5 comptes ont été confirmés le 18/11/2026 comme appartenant à des bénévoles. Le rôle « rédacteur » existe et n'est utilisé par personne. **Décision de l'association** : tout administrateur peut en créer d'autres ; risque accepté, avec revue périodique des comptes recommandée.
-4. Les autorisations de droit à l'image pour les photos, vidéos et témoignages.
-5. L'existence réelle d'une newsletter ou d'un outil de mesure d'audience, mentionnés dans les textes légaux mais absents du code.
-6. Le contenu externe éventuellement déjà présent dans les articles.
+4. Les autorisations de droit à l'image pour les photos, vidéos et témoignages ont été vérifiées avec la fondatrice.
+5. La question de l'existence réelle d'une newsletter ou d'un outil de mesure d'audience, mentionnés dans les textes légaux mais absents du code, a été tranchée.
+6. La question du contenu externe éventuellement déjà présent dans les articles a été tranchée.

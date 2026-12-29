@@ -38,7 +38,7 @@ Projet de portfolio GRC : audit de conformité RGPD d'un site web d'association 
 - Pas d'indépendance (voir plus haut).
 - Pas de journaux d'accès sur la période d'exposition : on ne peut prouver ni l'exploitation ni son absence, seulement la vérification des comptes existants.
 - Les décisions de notification (CNIL, personnes) appartiennent à l'association ; ce dépôt documente l'évaluation, pas la décision.
-- Les bases légales et les délais retenus ont été validés par l'association. Les marques ⚠ signalent les hypothèses.
+- Les bases légales et les délais retenus ont été validés par l'association. Un ⚠ marque un choix retenu avec l'association (hypothèse initiale).
 
 ## Suite du portfolio
 
